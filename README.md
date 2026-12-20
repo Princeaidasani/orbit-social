@@ -2,8 +2,8 @@
 
 A mini social feed where people share text and photos, like, and comment. Built for the 3W Full Stack Internship assignment, with a look inspired by the TaskPlanet app.
 
-- **Live app:** ADD_VERCEL_LINK
-- **API:** ADD_RENDER_LINK/api/health
+- **Live app:** https://orbit-social-inky.vercel.app
+- **API:** https://orbit-social-api-wokl.onrender.com/api/health
 - **Demo login:** `demo@example.com` / `demo12345` (or sign up, it takes ten seconds)
 
 > The API is on Render's free plan, which sleeps when idle. The first visit can take up to a minute.
