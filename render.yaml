@@ -1,0 +1,20 @@
+# Render Blueprint: New > Blueprint > pick this repo, then fill in the two values marked sync: false.
+services:
+  - type: web
+    name: orbit-social-api
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: backend
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_URL
+        sync: false
